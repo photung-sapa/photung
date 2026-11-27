@@ -1,0 +1,28 @@
+.banner {
+	background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.1)), url(../../images/anhphotung.jpg);
+	background-size: cover;
+    background-position: center 60%;
+	color: white;
+	padding: 30px 0px 260px 0px;
+	position: relative;
+}
+.banner h1 {
+  font-size: 30px;
+  position: absolute;
+  margin: 0;
+  top: 20px;
+  left: 40px;
+}
+
+.banner h2 {
+  font-size: 20px;
+  font-weight: lighter;
+  opacity: 0.92;
+  margin: 3px 20px 0 20px;
+  text-align: center;
+}
+.banner .btn-brown {
+  position: absolute;
+  top: 30px;
+  right: 40px;
+}

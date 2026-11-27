@@ -1,0 +1,48 @@
+@import url("https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+body {
+	font-family: 'Montserrat', sans-serif;
+	font-size: 18px;
+}
+h1,h2,h3 {
+	font-family: 'Lora', serif;
+	font-weight: bold;
+}
+a {
+	text-decoration: none;
+}
+.banner {
+  position: relative;
+}
+
+.btn-banner-top {
+  position: absolute;
+  top: 10px;
+  right: 40px;
+}
+.contact-box {
+  text-align: center;
+  margin: 40px auto;
+}
+
+.copy-phone {
+  background-color: #8B5A2B; /* Màu nâu ấm giống nút Book a table */
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.copy-phone:hover {
+  background-color: #6F451E; /* Đậm hơn chút khi di chuột vào */
+}
